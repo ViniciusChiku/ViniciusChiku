@@ -20,7 +20,7 @@ Além dos projetos e exercícios teóricos de cursos que realizei para dominar a
 ### 🖨️ [Mapa Juruá - Gestão de Ativos](https://github.com/ViniciusChiku/impressoras-jurua)
 > **💡 A Motivação:** Meu primeiro grande projeto prático de programação! Desenvolvi essa ferramenta de forma autônoma para me ajudar a ter um controle centralizado, organizar o dia a dia e facilitar a minha rotina corrida como técnico residente da Simpress no cliente Dasa (NTO Juruá).
 *   **Scanner Integrado (Câmera):** Uso da câmera de dispositivos móveis para leitura instantânea de código de barras/seriais de impressoras físicas no NTO, eliminando falhas de digitação manual de números de série longos.
-*   **Integração com Excel:** Importação em lote de dispositivos a partir de planilhas Simpress e exportação de relatórios rápidos de bilhetagem em formato `.xlsx` usando SheetJS.
+*   **Integracão com Excel:** Importação em lote de dispositivos a partir de planilhas Simpress e exportação de relatórios rápidos de bilhetagem em formato `.xlsx` usando SheetJS.
 *   **Upload de Auditoria:** Fotos de folhas físicas de leitura de contadores enviadas de forma segura para o Firebase Storage para controle financeiro.
 *   *Tecnologias:* React 19, Firebase (Firestore/Storage/Auth), TailwindCSS, html5-qrcode.
 
@@ -47,4 +47,5 @@ Acredito que o futuro do desenvolvimento está na colaboração inteligente entr
 
 ## 📫 Vamos nos conectar?
 
+*   **E-mail de Contato:** [Vini.chiku123@gmail.com](mailto:Vini.chiku123@gmail.com)
 *   **Foco Atual:** Em transição de carreira para desenvolvimento profissional e buscando projetos interessantes e desafiadores para resolver!
